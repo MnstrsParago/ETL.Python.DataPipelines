@@ -1,0 +1,79 @@
+TEAM TASK
+
+You are part of a 3-person data processing team(there can be also 2 or 1 student in a group). Your task is to extract structured information from unstructured product descriptions and insert it into a relational SQL database. The dataset simulates real-world e-commerce data, with incomplete and messy fields (e.g., missing color or price). You will perform:
+
+1. Preprocessing
+2. Field Extraction
+3. Team Collaboration
+4. SQL Record Construction
+
+
+
+Dataset
+Download the dataset here:
+products_200.json
+
+Each group is assigned one or more product descriptions from this file. You will parse the relevant information and build a full SQL insert for each record.
+
+
+Group Roles & Responsibilities
+Each group consists of 3 students. Work is divided as follows:
+
+  Role	Student Responsibility Student A Extract: brand, model
+Student B Extract: price_value, currency, country_origin
+Student C Extract: color, weight_g, product_code
+
+Each student extracts their fields independently. Then the group collaborates to combine their work into a single SQL insert statement per product.
+
+
+Fields to Extract (per product)
+Field	Type	Description
+id	INT	Product ID from the JSON file
+brand	TEXT	Company or brand name
+model	TEXT	Model number or identifier (e.g., "X200")
+price_value	DECIMAL(10,2) Product price (if available) currency	CHAR(3)	Currency code (USD, EUR, etc.) country_origin TEXT	Country of origin
+color	TEXT	Main color name (if present)
+weight_g	INT	Weight in grams
+product_code	TEXT	Unique identifier (UPC, EAN, etc.)
+
+
+
+
+
+
+Submission Instructions
+Each group must submit exactly two files:
+
+
+
+1. Python Script (extract_and_insert.py)
+
+A working Python script that:
+
+* Loads your assigned portion of products_200.json
+* Extracts the relevant fields (brand, model, etc.)
+* Generates and prints or executes SQL INSERT statements
+
+Minimum Requirements:
+
+* Clearly structured code with function definitions
+* Each student's responsibility (A/B/C) must be identifiable in comments or code sections
+* The script may use regex, simple NLP, or string parsing logic
+
+
+
+2. Screenshot of Inserted Data (screenshot.png, screenshot.jpg, or any image format)
+Take a screenshot of your SQL database viewer or terminal showing the inserted rows in the
+extracted_products table. Make sure:
+* At least one full inserted row is visible
+* Your group name or group ID is visible somewhere (in terminal, SQL table, or filename)
+* The image is clear and readable
+
+
+
+Do NOT submit:
+* ZIP files
+* CSVs
+* JSONs
+* PDFs
+* Any intermediate files
