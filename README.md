@@ -1,58 +1,43 @@
 # 🧼 **Product ETL Pipeline**
 
-**Subject:** Educational Practice  
-**Name:** Ayazbek Abdanur
+**Subject:** ETL (Extract, Transform, Load) with Regular Expressions  
+**Name:** Abdanur
 
 ## 📌 Project Description
-
-This project demonstrates a basic **ETL (Extract, Transform, Load)** pipeline using Python. The goal was to extract meaningful fields from unstructured product descriptions stored in a JSON file, transform them into structured format through parsing and cleaning, and finally load the results into a local SQLite database.
-
-The task mirrors the kind of data cleaning and ingestion processes used in real-world analytics and warehousing pipelines, with a focus on string manipulation, regular expressions, and database operations.
+This project is a small ETL pipeline written in Python.  
+It reads product data from a JSON file, extracts useful fields from messy text using regular expressions, cleans the values, and saves the result into an SQLite database.
 
 ## 💡 Features
-
-* 📦 Parses raw product descriptions to extract:
-
-  * Brand and Model
-  * Price and Currency
-  * Country of Origin
-  * Color and Weight
-  * Product Code
-* 🧼 Skips invalid/missing fields and handles common edge cases
-* 🗃️ Stores clean data into a structured SQLite database (`extracted_products.db`)
-* 🧪 Handles up to 200 records from a JSON source file
-* ✅ Output confirmation on successful data load
+- Reads products from a JSON file (up to 200 records)
+- Extracts fields from unstructured descriptions:
+  - brand / model
+  - price / currency
+  - country of origin
+  - color / weight
+  - product code
+- Skips invalid or missing fields and handles common edge cases
+- Saves cleaned data into `extracted_products.db` (SQLite)
 
 ## 📦 Technologies
-
-* **Python 3**
-* **SQLite**
-* **Regular Expressions (`re` module)**
-* **JSON processing**
+- Python 3
+- SQLite
+- Regular Expressions (`re`)
+- JSON
 
 ## 🚀 How to Run
-
-1. Make sure your environment has **Python 3.x** installed.
-
-2. Clone the repository:
-
+1. Clone the repository:
    ```bash
-   git clone https://github.com/MnstrsParago/EDU.PRACTICE.Product_ETL.git
-   cd EDU.PRACTICE.Product_ETL
+   git clone https://github.com/MnstrsParago/ETL.Regex.ProductCatalog.git
+   cd ETL.Regex.ProductCatalog
    ```
-
-3. Place the `products_200.json` file in the expected path or modify the path in the script.
-
-4. Run the ETL script:
-
+2. Make sure the input file `products_200.json` is in the correct location (or update the path in the script).
+3. Run the ETL script:
    ```bash
    python extract_and_insert.py
    ```
-
-5. After running, the output will be saved in `extracted_products.db`, which can be opened using any SQLite browser or tool.
+4. After running, check the SQLite database file:
+   - `extracted_products.db`
 
 ## 📘 Reflection
-
-This project is a hands-on implementation of a data pipeline — similar to filtering water: raw product data is extracted, cleaned, normalized, and finally stored in a clean, structured format.
-
-Even though working with unstructured text using regular expressions was a challenging part, the result proved to be rewarding. I now have a much deeper understanding of how data pipelines work and how to build one from scratch using Python.
+This project helped me practice working with real-world messy text data.  
+Using regex for extraction was the hardest part, but it clearly showed how raw data can be transformed into a clean and structured database.
